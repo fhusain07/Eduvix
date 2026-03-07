@@ -40,17 +40,17 @@ export const Footer: React.FC = () => {
           <div>
             <h3 className="font-semibold mb-4">Platform</h3>
             <ul className="space-y-2">
-              <li><a href="#features" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Features</a></li>
-              <li><a href="#pricing" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Pricing</a></li>
-              <li><a href="#tech" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Tech Stack</a></li>
+              <li><a href="#modules" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Modules</a></li>
+              <li><a href="#screenshots" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Product Preview</a></li>
+              <li><a href="#integrations" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Connected Workflows</a></li>
             </ul>
           </div>
           <div>
             <h3 className="font-semibold mb-4">Solutions</h3>
             <ul className="space-y-2">
-              <li><a href="#about" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">School ERP SaaS</a></li>
-              <li><a href="#features" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Attendance & Exams</a></li>
-              <li><a href="#features" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Fee & Communication</a></li>
+              <li><a href="#why-eduvix" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Why EDUVIX</a></li>
+              <li><a href="#mobile-app" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Access Anywhere</a></li>
+              <li><a href="#testimonials" className="text-sm text-muted-foreground hover:text-electric-blue transition-colors cursor-pointer">Platform Highlights</a></li>
             </ul>
           </div>
           <div>

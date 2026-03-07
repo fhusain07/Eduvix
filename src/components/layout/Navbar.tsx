@@ -6,10 +6,10 @@ import { useTheme } from '@/contexts/ThemeContext';
 import { Button } from '@/components/ui/button';
 const navLinks = [
   { name: 'Home', href: '#home' },
-  { name: 'Features', href: '#features' },
-  { name: 'About', href: '#about' },
-  { name: 'Pricing', href: '#pricing' },
-  { name: 'Tech Stack', href: '#tech' },
+  { name: 'Modules', href: '#modules' },
+  { name: 'Why EDUVIX', href: '#why-eduvix' },
+  { name: 'Access Anywhere', href: '#mobile-app' },
+  { name: 'FAQ', href: '#faq' },
   { name: 'Contact', href: '#contact' },
 ];
 export const Navbar: React.FC = () => {
